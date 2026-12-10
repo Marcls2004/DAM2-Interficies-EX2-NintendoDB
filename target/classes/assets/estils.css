@@ -38,6 +38,16 @@
     -fx-text-fill: #34495E;
 }
 
+/* Oculta las líneas y el efecto hover en las celdas vacías */
+.list-cell:empty {
+    -fx-border-width: 0;
+    -fx-background-color: #FFFFFF;
+}
+
+.list-cell:empty:hover {
+    -fx-background-color: #FFFFFF;
+}
+
 /* 
   EFECTO AL PASAR EL RATÓN (Hover):
   Cambia el fondo de la celda a un gris muy suave cuando el usuario posiciona el cursor encima.

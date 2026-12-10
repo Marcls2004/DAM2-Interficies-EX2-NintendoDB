@@ -57,13 +57,7 @@
         "name": "Fox",
         "image": "character_fox.png",
         "color": "brown",
-        "game": "Pokémon"
-    },
-    {
-        "name": "Pikachu",
-        "image": "character_pikachu.png",
-        "color": "brown",
-        "game": "Metroid"
+        "game": "Star Fox"
     },
     {
         "name": "Kirby",
